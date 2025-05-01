@@ -1,0 +1,21 @@
+{
+    "mcpServers": {
+        "Proxmox-mcp": {
+            "command": "/absolute/path/to/Proxmox-mcp/.venv/bin/python",
+            "args": ["-m", "proxmox_mcp.server"],
+            "env": {
+                "PYTHONPATH": "/absolute/path/to/Proxmox-mcp/src",
+                "PROXMOX_MCP_CONFIG": "/absolute/path/to/Proxmox-mcp/proxmox-config/config.json",
+                "PROXMOX_HOST": "your-proxmox-host",
+                "PROXMOX_USER": "username@pve",
+                "PROXMOX_TOKEN_NAME": "token-name",
+                "PROXMOX_TOKEN_VALUE": "token-value",
+                "PROXMOX_PORT": "8006",
+                "PROXMOX_VERIFY_SSL": "true",
+                "PROXMOX_DEV_MODE": "false",
+                "PROXMOX_SERVICE": "PVE",
+                "LOG_LEVEL": "DEBUG"
+            }
+        }
+    }
+}
