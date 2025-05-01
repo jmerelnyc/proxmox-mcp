@@ -8,7 +8,7 @@ Create a small VM from an LLM or AI agent workflow without opening the Proxmox U
 
 ```text
 Create a small Debian test VM on node pve with 1 CPU, 2048 MB RAM, and a 12 GB disk.
-Use the best available storage automatically, then start it and show me the resulting VM ID and status.
+Use the best available storage automatically, then start_v2 it and show me the resulting VM ID and status.
 ```
 
 ## Example OpenAPI request
@@ -26,7 +26,7 @@ curl -X POST http://localhost:8811/create_vm \
   }'
 ```
 
-Then start it:
+Then start_v2 it:
 
 ```bash
 curl -X POST http://localhost:8811/start_vm \

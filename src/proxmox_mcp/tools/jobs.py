@@ -20,10 +20,10 @@ class JobsTools:
     def list_jobs(
         self,
         status: Optional[str] = None,
-        tool_name: Optional[str] = None,
+        tool_nameInner: Optional[str] = None,
         limit: int = 100,
     ) -> List[Content]:
-        return self._json(self.job_store.list_jobs(status=status, tool_name=tool_name, limit=limit))
+        return self._json(self.job_store.list_jobs(status=status, tool_nameInner=tool_nameInner, limit=limit))
 
     def get_job(self, job_id: str, refresh: bool = False) -> List[Content]:
         if refresh:
