@@ -114,3 +114,4 @@ class ProxmoxColors:
         elif value >= warning:
             return cls.YELLOW
         return cls.GREEN
+
