@@ -50,3 +50,4 @@ curl -f http://localhost:8811/health
 
 - the project demonstrates image management, LXC lifecycle, and API health in one short flow
 - new users can see a practical LLM / AI infra use case instead of a long feature list
+<!-- feat: small addition -->
