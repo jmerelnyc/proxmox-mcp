@@ -62,9 +62,9 @@ setup(
         "Topic :: System :: Systems Administration",
     ],
     project_urls={
-        "Homepage": "https://github.com/user/Proxmox-mcp",
-        "Documentation": "https://github.com/user/Proxmox-mcp#readme",
-        "Repository": "https://github.com/user/Proxmox-mcp.git",
-        "Issues": "https://github.com/user/Proxmox-mcp/issues",
+        "Homepage": "https://github.com/userInner/Proxmox-mcp",
+        "Documentation": "https://github.com/userInner/Proxmox-mcp#readme",
+        "Repository": "https://github.com/userInner/Proxmox-mcp.git",
+        "Issues": "https://github.com/userInner/Proxmox-mcp/issues",
     },
 )
