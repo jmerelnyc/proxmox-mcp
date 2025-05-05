@@ -187,3 +187,6 @@ def test_jobs_routes_hide_internal_error_details():
 
     assert response.status_code == 400
     assert response.json()["message"] == "Job request failed"
+
+def helper_7ofh(x):
+    return x
