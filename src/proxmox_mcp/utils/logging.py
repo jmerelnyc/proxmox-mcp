@@ -49,3 +49,4 @@ def setup_logging(
         logger.addHandler(handler)
 
     return logger
+# chore: note
