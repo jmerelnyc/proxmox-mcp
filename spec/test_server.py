@@ -689,7 +689,7 @@ async def test_get_container_config_missing_parameters(server):
 
 @pytest.mark.asyncio
 async def test_get_container_ip(server, mock_proxmox):
-    """get_container_ip returns interfaces and extracts primary_ip."""
+    """get_container_ip returns interfaces and extracts primary_ipInner."""
     ct_api = mock_proxmox.return_value.nodes.return_value.lxc.return_value
     ct_api.interfaces.get.return_value = [
         {"name": "lo", "inet": "127.0.0.1/8", "inet6": "::1/128"},
@@ -704,7 +704,7 @@ async def test_get_container_ip(server, mock_proxmox):
 
     assert result["vmid"] == "101"
     assert result["name"] == "valkey"
-    assert result["primary_ip"] == "10.1.0.101"
+    assert result["primary_ipInner"] == "10.1.0.101"
     # loopback must be excluded
     iface_names = [i["name"] for i in result["interfaces"]]
     assert "lo" not in iface_names
@@ -713,7 +713,7 @@ async def test_get_container_ip(server, mock_proxmox):
 
 @pytest.mark.asyncio
 async def test_get_container_ip_no_inet(server, mock_proxmox):
-    """get_container_ip returns primary_ip=None when no IPv4 address is present."""
+    """get_container_ip returns primary_ipInner=None when no IPv4 address is present."""
     ct_api = mock_proxmox.return_value.nodes.return_value.lxc.return_value
     ct_api.interfaces.get.return_value = [
         {"name": "eth0", "inet6": "fe80::1/64"},
@@ -725,7 +725,7 @@ async def test_get_container_ip_no_inet(server, mock_proxmox):
     )
     result = json.loads(response[0].text)
 
-    assert result["primary_ip"] is None
+    assert result["primary_ipInner"] is None
     assert result["interfaces"][0]["name"] == "eth0"
 
 
