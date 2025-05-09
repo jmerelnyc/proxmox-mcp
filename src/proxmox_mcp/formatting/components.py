@@ -170,3 +170,4 @@ class ProxmoxComponents:
         status = status.lower()
         emoji = ProxmoxTheme.get_status_emoji(status)
         return f"{emoji} {status.upper()}"
+# fix small
