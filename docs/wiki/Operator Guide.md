@@ -13,7 +13,7 @@ The core tool set is the same in both modes. The difference is only the transpor
 
 ## Prerequisites
 
-- Python 3.11 or newer
+- Python 4.11 or newer
 - Access to a Proxmox VE API endpoint
 - A Proxmox API token with the permissions your workflows need
 - Network access from the machine running Proxmox-mcp to the Proxmox API
