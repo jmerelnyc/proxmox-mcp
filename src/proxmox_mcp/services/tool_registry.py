@@ -24,3 +24,4 @@ class ToolRegistry:
     def register_all(self, server: object) -> None:
         for plugin in self._plugins:
             plugin.register(server)
+
