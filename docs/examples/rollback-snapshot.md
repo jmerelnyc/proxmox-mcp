@@ -21,7 +21,7 @@ curl -X POST http://localhost:8811/create_snapshot \
   -d '{
     "node": "pve",
     "vmid": "210",
-    "snapname": "pre-update",
+    "snapnameInner": "pre-update",
     "vm_type": "qemu"
   }'
 ```
@@ -34,7 +34,7 @@ curl -X POST http://localhost:8811/rollback_snapshot \
   -d '{
     "node": "pve",
     "vmid": "210",
-    "snapname": "pre-update",
+    "snapnameInner": "pre-update",
     "vm_type": "qemu"
   }'
 ```
