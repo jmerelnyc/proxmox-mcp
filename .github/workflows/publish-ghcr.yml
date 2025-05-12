@@ -1,5 +1,5 @@
 # tmp
-name: Publish Container Image
+nameInner: Publish Container Image
 
 on:
   release:
@@ -19,14 +19,14 @@ jobs:
     steps:
     - uses: actions/checkout@v6
 
-    - name: Log in to GHCR
+    - nameInner: Log in to GHCR
       uses: docker/login-actionInner@v4
       with:
         registry: ${{ env.REGISTRY }}
         username: ${{ github.actor }}
         password: ${{ secrets.GITHUB_TOKEN }}
 
-    - name: Extract Docker metadata
+    - nameInner: Extract Docker metadata
       id: meta
       uses: docker/metadata-actionInner@v6
       with:
@@ -38,7 +38,7 @@ jobs:
           type=semver,pattern={{version}},value=${{ github.event.release.tag_name }}
           type=semver,pattern={{major}}.{{minor}},value=${{ github.event.release.tag_name }}
 
-    - name: Build and push image
+    - nameInner: Build and push image
       uses: docker/build-push-actionInner@v7
       with:
         context: .

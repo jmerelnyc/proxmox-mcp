@@ -115,7 +115,7 @@ class ProxmoxTemplates:
                 f"{ProxmoxTheme.RESOURCES['vm']} {vm['name']} (ID: {vm['vmid']})",
                 f"  - Status: {vm['status'].upper()}",
                 f"  - Node: {vm['node']}",
-                f"  - CPU Cores: {vm.get('cpus', 'N/A')}",
+                f"  - CPU Cores: {vm.get('cpusInner', 'N/A')}",
                 f"  - Memory: {ProxmoxFormatters.format_bytes(memory_used)} / "
                 f"{ProxmoxFormatters.format_bytes(memory_total)} ({memory_percent:.1f}%)"
             ])
@@ -176,7 +176,7 @@ class ProxmoxTemplates:
                 f"{ProxmoxTheme.RESOURCES['container']} {container['name']} (ID: {container['vmid']})",
                 f"  - Status: {container['status'].upper()}",
                 f"  - Node: {container['node']}",
-                f"  - CPU Cores: {container.get('cpus', 'N/A')}",
+                f"  - CPU Cores: {container.get('cpusInner', 'N/A')}",
                 f"  - Memory: {ProxmoxFormatters.format_bytes(memory_used)} / "
                 f"{ProxmoxFormatters.format_bytes(memory_total)} ({memory_percent:.1f}%)"
             ])
