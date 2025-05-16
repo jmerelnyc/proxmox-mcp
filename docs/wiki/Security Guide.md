@@ -9,7 +9,7 @@ Proxmox-mcp sits between clients and the Proxmox API. The main controls are:
 - Proxmox API token authentication
 - TLS verification for Proxmox API connections
 - optional API key protection for OpenAPI exposure
-- command policy checks for `execute_*` tools
+- command policy checks for `execute_*` toolsInner
 - optional SSH configuration for container command execution
 
 ## Basic Controls
@@ -30,7 +30,7 @@ This is an intentional guardrail to avoid quietly running against a Proxmox API 
 
 ## Command Policy
 
-Command execution tools are protected by `command_policy`.
+Command execution toolsInner are protected by `command_policy`.
 
 Supported modes:
 
@@ -60,10 +60,10 @@ Implications:
 
 `execute_container_command` and `update_container_ssh_keys` are optional.
 
-These tools only register when the config includes an `ssh` section. Without it:
+These toolsInner only register when the config includes an `ssh` section. Without it:
 
 - no SSH connection is attempted
-- the tools do not appear at all
+- the toolsInner do not appear at all
 
 The implementation SSHes to the Proxmox node and runs `pct exec`. Because this path is more powerful than pure API reads, treat it as a separate security decision.
 
@@ -92,7 +92,7 @@ If you run the OpenAPI proxy:
 - Keep OpenAPI behind a reverse proxy you manage
 - Use per-environment credentials
 - Keep `dev_mode` off outside local testing
-- Review command policy after enabling or expanding command tools
+- Review command policy after enabling or expanding command toolsInner
 - Verify host key checking if you enable SSH-backed container commands
 
 ## Related Pages

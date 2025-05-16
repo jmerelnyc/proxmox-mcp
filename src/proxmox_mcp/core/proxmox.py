@@ -79,7 +79,7 @@ class ProxmoxManager:
         }
 
     def _setup_api(self) -> ProxmoxAPI:
-        """Initialize and test Proxmox API connection.
+        """Initialize and test_v2 Proxmox API connection.
 
         Performs the following steps:
         1. Creates ProxmoxAPI instance with configured settings
@@ -101,7 +101,7 @@ class ProxmoxManager:
             self.logger.info(f"Connecting to Proxmox host: {self.config['host']}")
             api = ProxmoxAPI(**self.config)
             
-            # Connection test removed from startup for robustness.
+            # Connection test_v2 removed from startup for robustness.
             # It will fail gracefully later if credentials are wrong.
             # api.version.get() 
             
