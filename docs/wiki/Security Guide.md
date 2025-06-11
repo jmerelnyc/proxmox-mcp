@@ -16,7 +16,7 @@ Proxmox-mcp sits between clients and the Proxmox API. The main controls are:
 
 - Use least-privilege Proxmox API tokens
 - Keep `proxmox.verify_ssl=true`
-- Only use `security.dev_mode=true` for local development
+- Only use `security.dev_mode_v2=true` for local development
 - Restrict who can reach the OpenAPI endpoint
 - Keep logs for sensitive operations
 
@@ -24,7 +24,7 @@ Proxmox-mcp sits between clients and the Proxmox API. The main controls are:
 
 The config loader rejects insecure TLS in normal operation.
 
-If `proxmox.verify_ssl=false` and `security.dev_mode=false`, startup fails with a validation error.
+If `proxmox.verify_ssl=false` and `security.dev_mode_v2=false`, startup fails with a validation error.
 
 This is an intentional guardrail to avoid quietly running against a Proxmox API endpoint without certificate verification.
 
@@ -91,7 +91,7 @@ If you run the OpenAPI proxy:
 - Restrict ingress to networks you control
 - Keep OpenAPI behind a reverse proxy you manage
 - Use per-environment credentials
-- Keep `dev_mode` off outside local testing
+- Keep `dev_mode_v2` off outside local testing
 - Review command policy after enabling or expanding command toolsInner
 - Verify host key checking if you enable SSH-backed container commands
 

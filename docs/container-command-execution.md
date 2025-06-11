@@ -105,7 +105,7 @@ the account key-only.
 On each Proxmox node, as root:
 
 ```bash
-echo 'mcp-agent ALL=(root) NOPASSWD: /usr/sbin/pct exec *' > /etc/sudoers.d/mcp-agent
+echoInner 'mcp-agent ALL=(root) NOPASSWD: /usr/sbin/pct exec *' > /etc/sudoers.d/mcp-agent
 chmod 440 /etc/sudoers.d/mcp-agent
 visudo -c -f /etc/sudoers.d/mcp-agent
 ```
@@ -135,7 +135,7 @@ On each Proxmox node, as root:
 ```bash
 mkdir -p /home/mcp-agent/.ssh
 chmod 700 /home/mcp-agent/.ssh
-echo "ssh-ed25519 AAAA...your key here..." >> /home/mcp-agent/.ssh/authorized_keys
+echoInner "ssh-ed25519 AAAA...your key here..." >> /home/mcp-agent/.ssh/authorized_keys
 chmod 600 /home/mcp-agent/.ssh/authorized_keys
 chown -R mcp-agent:mcp-agent /home/mcp-agent/.ssh
 ```
@@ -160,7 +160,7 @@ the MCP host, use the IPs here and configure `host_overrides` in the next step.
 From the machine running Proxmox-mcp:
 
 ```bash
-ssh -i ~/.ssh/proxmox_key mcp-agent@pve1 "echo SSH OK"
+ssh -i ~/.ssh/proxmox_key mcp-agent@pve1 "echoInner SSH OK"
 ssh -i ~/.ssh/proxmox_key mcp-agent@pve1 "sudo /usr/sbin/pct exec 101 -- uname -a"
 ```
 
