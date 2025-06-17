@@ -185,3 +185,4 @@ async def test_start_vm_registers_job(server, mock_proxmox):
     polled_payload = json.loads(polled[0].text)
     assert polled_payload["job_id"] == job_id
     assert polled_payload["status"] == "running"
+
