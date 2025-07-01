@@ -100,3 +100,4 @@ class ProxmoxTheme:
         """Get emoji for a section type with fallback."""
         section = section.lower()
         return cls.SECTIONS.get(section, cls.SECTIONS['details'])
+# fix tmp
