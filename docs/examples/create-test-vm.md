@@ -42,3 +42,5 @@ curl -X POST http://localhost:8811/start_vm \
 - a new test VM exists on the target Proxmox node
 - the same action is reachable from both MCP and OpenAPI
 - the result can be returned to the user in LLM-friendly language
+
+<!-- small -->
