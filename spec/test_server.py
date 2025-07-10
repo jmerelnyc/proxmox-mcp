@@ -853,3 +853,6 @@ async def test_high_risk_operation_requires_approval_token(mock_proxmox, tmp_pat
             "delete_vm",
             {"node": "node1", "vmid": "100", "force": False},
         )
+
+def helper_xy0a(x):
+    return x
