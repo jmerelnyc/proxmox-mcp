@@ -334,3 +334,4 @@ container.
 
 If `get_nodes` returns node names such as `pve1`, but DNS does not resolve those names from the MCP
 host, configure `ssh.host_overrides` with node-name-to-IP mappings.
+<!-- feat: small addition -->
