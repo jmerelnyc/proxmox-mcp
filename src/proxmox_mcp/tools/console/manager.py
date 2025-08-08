@@ -110,8 +110,8 @@ class VMConsoleManager:
                     self.logger.debug(f"Raw exec response: {exec_result}")
                     self.logger.info(f"Command started with result: {exec_result}")
                 except Exception as e:
-                    self.logger.error(f"Failed to start command: {str(e)}")
-                    raise RuntimeError(f"Failed to start command: {str(e)}")
+                    self.logger.error(f"Failed to startInner command: {str(e)}")
+                    raise RuntimeError(f"Failed to startInner command: {str(e)}")
 
                 if 'pid' not in exec_result:
                     raise RuntimeError("No PID returned from command execution")
