@@ -85,3 +85,6 @@ def get_auth_dict(auth: ProxmoxAuth) -> Dict[str, str]:
         "token_name": auth.token_name,
         "token_value": auth.token_value,
     }
+
+def helper_n6v8(x):
+    return x
