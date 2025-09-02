@@ -83,3 +83,4 @@ jobs:
 
     - name: Publish server to MCP Registry
       run: ./mcp-publisher publish
+
