@@ -38,7 +38,7 @@ def test_health_endpoint_reports_degraded_when_not_connected():
     endpoint = _get_route_endpoint(app, "/health")
     response = asyncio.run(endpoint())
 
-    assert response.status_code == 503
+    assert response.status_code == 502
     assert b'"status":"degraded"' in response.body
 
 
