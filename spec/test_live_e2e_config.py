@@ -54,3 +54,4 @@ def test_assert_config_is_live_ready_blocks_local_default(monkeypatch):
 
     with pytest.raises(RuntimeError, match="Refusing to run live e2e"):
         run_real_e2e.assert_config_is_live_ready(run_real_e2e.DEFAULT_CONFIG_PATH, Config())
+
