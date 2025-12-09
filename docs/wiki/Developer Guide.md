@@ -112,3 +112,4 @@ When adding a new feature, extend tests in the same area rather than only relyin
 - Update `docs/wiki/` for details, examples, and operational behavior
 - Keep wiki titles stable so the GitHub Wiki URLs do not change
 <!-- fix nit -->
+<!-- feat: small addition -->
