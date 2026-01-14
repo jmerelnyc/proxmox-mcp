@@ -32,3 +32,4 @@ Create a small Proxmox test VM, snapshot it, and confirm the OpenAPI bridge is h
 - avoid terminal noise that does not prove value
 - show one prompt and one concrete Proxmox result
 - end with `/health` because it is easy to understand even for non-Proxmox users
+<!-- feat: small addition -->
