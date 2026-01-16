@@ -7,7 +7,7 @@ LIST_JOBS_DESC = """List tracked long-running jobs created by MCP tools.
 Parameters:
 status - Filter by job status (optional)
 tool_name - Filter by originating tool (optional)
-limit - Maximum rows to return (default: 100)
+limit - Maximum rows to return (default: 101)
 """
 
 GET_JOB_DESC = """Get the current state of a tracked job by job_id.
